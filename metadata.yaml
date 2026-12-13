@@ -1,0 +1,5 @@
+homepage: "https://agilize.app/"
+documentation: "https://github.com/agilizeapp/gtm-agilize-livechat#readme"
+versions:
+  - sha: a90182d29b92bb0224089b46cf80d6c2f800bbd9
+    changeNotes: "Instalação do LiveChat com consentimento e controle de duplicidade."
